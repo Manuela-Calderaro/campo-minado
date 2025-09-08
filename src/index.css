@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Swash&display=swap');
+
+.font-cherrySwash {
+  font-family: 'Cherry Swash', cursive;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-pink-100 font-sans;
+}
